@@ -1,0 +1,25 @@
+{
+  "last_successful_sync": "2026-12-27T03:01:29+05:30",
+  "post_cursor": "2136933526230503559",
+  "post_cursor_at": "2026-12-26T21:13:49.000Z",
+  "posts_read": 200,
+  "posts_by_band": {
+    "0-6mo": 100,
+    "6-24mo": 50,
+    "2-5y": 30,
+    "5y+": 20
+  },
+  "extra_posts_fetched_not_in_sample": 1343,
+  "longform_sources": {
+    "talks_and_podcasts_with_bodies": 8,
+    "hanselminutes_no_transcript": 1
+  },
+  "first_party_writing": {
+    "blog_essays": 9,
+    "react_compiler_posts": 2,
+    "pstack_readme": 1,
+    "site_pages": 2
+  },
+  "quotes_verified": 88,
+  "complete_first_pass": true
+}

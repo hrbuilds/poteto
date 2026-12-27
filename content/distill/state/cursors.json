@@ -1,0 +1,16 @@
+{
+  "x": {
+    "user_id": "2832427459",
+    "newest_post_id": "2136933526230503559",
+    "newest_post_at": "2026-12-26T21:13:49.000Z",
+    "oldest_sampled_post_id": "539222348009062400",
+    "oldest_sampled_post_at": "2014-12-01T01:00:00.000Z",
+    "method": "search_posts_all from:poteto -is:retweet, windowed per age band (and tighter year/month slices for spread), sort_order=recency, full text from note_tweet.text when present. 1315 unique posts fetched into the pool; 200 sampled with time-strata + a standalone/length/likes score. Unused older-band slots were not needed (all four bands met their targets)."
+  },
+  "longform": {
+    "last_checked": "2026-12-27",
+    "link_follows_used": 42,
+    "web_searches": 12,
+    "note": "YouTube transcripts via WebFetch of youtube.com/api/timedtext?type=list&v=ID. Hanselminutes 2016 page had no transcript in the fetch. Lightcone and React Conf 2025 keynote captions are unlabelled multi-speaker."
+  }
+}

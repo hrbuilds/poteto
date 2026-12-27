@@ -1,0 +1,177 @@
+[
+  {
+    "type": "talk",
+    "title": "All Code Is Slop (Except Mine)",
+    "host": "AI Engineer CODE 2026",
+    "date": "2026-11-11",
+    "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+    "body": "state/sources/longform/aie-2026-all-code-is-slop.txt",
+    "alt": "state/sources/youtube/O_zcc6Xl12g.txt",
+    "note": "Official AIE transcript plus YouTube auto captions. Solo talk."
+  },
+  {
+    "type": "talk",
+    "title": "How I Shipped 2000 PRs Last Month \u2014 Trusting AI Agents (Compile talk)",
+    "host": "Cursor Compile / released on YouTube",
+    "date": "2026-09",
+    "url": "https://www.youtube.com/watch?v=NjoZoUm85x0",
+    "body": "state/sources/youtube/NjoZoUm85x0.txt",
+    "note": "Solo talk, YouTube auto captions."
+  },
+  {
+    "type": "podcast",
+    "title": "The Rise Of AI Coworkers",
+    "host": "Lightcone",
+    "date": "2026-11-14",
+    "url": "https://www.youtube.com/watch?v=y1-9yeYLJUo",
+    "body": "state/sources/youtube/y1-9yeYLJUo.txt",
+    "alt": "state/sources/longform/lightcone-2026-realalpha.txt",
+    "note": "Multi-speaker; YouTube captions unlabelled. Only clearly first-person lines used."
+  },
+  {
+    "type": "talk",
+    "title": "React Conf 2025 Day 1 keynote (Compiler 1.0 announcement, Lauren segment ~33:44 plus later Q&A)",
+    "host": "React Conf 2025",
+    "date": "2025-10-07",
+    "url": "https://www.youtube.com/watch?v=zyVRg2QR6LA",
+    "body": "state/sources/youtube/zyVRg2QR6LA.txt",
+    "note": "Full-day unlabelled stream. Used mainly as context; quotes taken from the first-party 1.0 blog she co-authored."
+  },
+  {
+    "type": "talk",
+    "title": "Forget About Memo",
+    "host": "React Conf 2024",
+    "date": "2024-05-15",
+    "url": "https://www.youtube.com/watch?v=Ixrf6YUP2us",
+    "body": "state/sources/youtube/Ixrf6YUP2us.txt",
+    "note": "Solo talk, YouTube auto captions. Also in the Day 1 stream at t=12020s."
+  },
+  {
+    "type": "podcast",
+    "title": "Engineer to manager and back again (Changelog Interviews #386)",
+    "host": "The Changelog",
+    "date": "2020",
+    "url": "https://changelog.com/podcast/386",
+    "body": "state/sources/longform/changelog-386-lauren.txt",
+    "note": "Official labelled transcript; Lauren lines extracted."
+  },
+  {
+    "type": "podcast",
+    "title": "Senior engineers and baby managers with Lauren Tan",
+    "host": "Software Sessions",
+    "date": "2020-07-01",
+    "url": "https://www.softwaresessions.com/episodes/senior-engineers-and-baby-managers/",
+    "body": "state/sources/longform/software-sessions-2020-lauren.txt",
+    "note": "Official labelled transcript; Lauren lines extracted."
+  },
+  {
+    "type": "talk",
+    "title": "Ambitious UX for Ambitious Apps",
+    "host": "EmberConf 2015",
+    "date": "2015-03-03",
+    "url": "https://www.youtube.com/watch?v=TlU0m18Pr-Y",
+    "body": "state/sources/youtube/TlU0m18Pr-Y.txt",
+    "note": "First conference talk. Solo, YouTube auto captions."
+  },
+  {
+    "type": "writing",
+    "title": "React Compiler v1.0",
+    "date": "2025-10-07",
+    "url": "https://react.dev/blog/2025/10/07/react-compiler-1",
+    "body": "state/sources/longform/react-compiler-1-blog.txt",
+    "note": "Co-authored with Joe Savona and Mofei Zhang."
+  },
+  {
+    "type": "writing",
+    "title": "React Compiler Beta Release",
+    "date": "2024-10-21",
+    "url": "https://react.dev/blog/2024/10/21/react-compiler-beta-release",
+    "body": "state/sources/longform/react-compiler-beta-blog.txt",
+    "note": "Sole author."
+  },
+  {
+    "type": "writing",
+    "title": "pstack README",
+    "date": "2026-11-29",
+    "url": "https://github.com/cursor/plugins/blob/main/pstack/README.md",
+    "body": "state/sources/longform/pstack-readme.txt",
+    "note": "First-person README. Fetched 2026-11-29; later model-routing lines may have been updated in-repo."
+  },
+  {
+    "type": "writing",
+    "title": "This Time Is Different",
+    "date": "2020-05-12",
+    "url": "https://www.no.lol/2020-05-11-this-time-is-different/",
+    "body": "state/sources/longform/blog-this-time-is-different.txt"
+  },
+  {
+    "type": "writing",
+    "title": "Does It Spark Joy?",
+    "date": "2020-02-17",
+    "url": "https://www.no.lol/2020-01-17-does-it-spark-joy/",
+    "body": "state/sources/longform/blog-does-it-spark-joy.txt"
+  },
+  {
+    "type": "writing",
+    "title": "Type Narrowing in TypeScript",
+    "date": "2019-12-28",
+    "url": "https://www.no.lol/2019-12-27-type-narrowing/",
+    "body": "state/sources/longform/blog-type-narrowing.txt"
+  },
+  {
+    "type": "writing",
+    "title": "Maximizing Success in Engineering Interviews",
+    "date": "2019-03-25",
+    "url": "https://www.no.lol/2019-03-25-maximizing-success-in-engineering-interviews/",
+    "body": "state/sources/longform/blog-engineering-interviews.txt"
+  },
+  {
+    "type": "writing",
+    "title": "Should I Become a Tech Lead?",
+    "date": "2019-03-09",
+    "url": "https://www.no.lol/2019-03-09-should-i-become-a-tech-lead/",
+    "body": "state/sources/longform/blog-should-i-become-a-tech-lead.txt"
+  },
+  {
+    "type": "writing",
+    "title": "An Engineer's Guide to Communication",
+    "date": "2018-02-26",
+    "url": "https://www.no.lol/2018-02-26-an-engineers-guide-to-communication/",
+    "body": "state/sources/longform/blog-engineers-guide-to-communication.txt"
+  },
+  {
+    "type": "writing",
+    "title": "I Am Still Learning",
+    "date": "2017-05-30",
+    "url": "https://www.no.lol/2017-05-30-i-am-still-learning/",
+    "body": "state/sources/longform/blog-i-am-still-learning.txt"
+  },
+  {
+    "type": "writing",
+    "title": "The Importance of Being Experience First",
+    "date": "2015-04-10",
+    "url": "https://www.no.lol/2015-04-10-the-importance-of-being-experience-first/",
+    "body": "state/sources/longform/blog-experience-first.txt"
+  },
+  {
+    "type": "writing",
+    "title": "My 2014 in Review \u2014 Or How I Beat Impostor Syndrome",
+    "date": "2014-12-28",
+    "url": "https://www.no.lol/2014-12-28-my-2014-in-review-or-how-i-beat-impostor-syndrome/",
+    "body": "state/sources/longform/blog-2014-in-review.txt"
+  },
+  {
+    "type": "writing",
+    "title": "no.lol writing index / about",
+    "date": "2026-11-29",
+    "url": "https://www.no.lol/",
+    "body": "state/sources/longform/site-home.txt"
+  },
+  {
+    "type": "writing",
+    "title": "no.lol speaking list",
+    "date": "2026-11-29",
+    "url": "https://www.no.lol/speaking/",
+    "body": "state/sources/longform/site-speaking.txt"
+  }
+]

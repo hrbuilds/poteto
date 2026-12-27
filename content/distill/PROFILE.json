@@ -1,0 +1,20 @@
+{
+  "display_name": "Lauren Tan (poteto)",
+  "slug": "poteto",
+  "identity_confirmed_by_user": true,
+  "identity_source": "User confirmed 2026-11-29: Lauren Tan, posts as @poteto on X and GitHub. Engineer on Grok Bot, previously at Cursor, React Compiler core team at Meta. No Wikipedia or Wikidata entry.",
+  "description": "Engineer on Grok Bot at SpaceXSI / xAI. Previously at Cursor, on the React Compiler core team at Meta, and an engineering manager at Netflix. Grew up in Singapore. Posts as @poteto on X and GitHub; writes at no.lol.",
+  "wikidata": null,
+  "wikipedia": null,
+  "official_links": {
+    "x_handle": "poteto",
+    "x_url": "https://x.com/poteto",
+    "x_user_id": "2832427459",
+    "github": "https://github.com/poteto",
+    "linkedin": "https://www.linkedin.com/in/laurenelizabethtan",
+    "website": "https://www.no.lol",
+    "pstack": "https://github.com/cursor/plugins/tree/main/pstack"
+  },
+  "github_mirror": null,
+  "companion_agent_id": "8a3d978d-2997-40b4-8478-725d0f766293"
+}
